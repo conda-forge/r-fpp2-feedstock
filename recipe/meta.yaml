@@ -3,7 +3,7 @@
 
 package:
   name: r-fpp2
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8c69bb8a8f538547f49bd23a6ad8343d1c3f465da5ca38425ae1e63fb1c8542f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
